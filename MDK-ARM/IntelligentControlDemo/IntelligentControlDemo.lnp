@@ -1,0 +1,27 @@
+--cpu=Cortex-M4.fp
+"intelligentcontroldemo\startup_stm32f407xx.o"
+"intelligentcontroldemo\main.o"
+"intelligentcontroldemo\gpio.o"
+"intelligentcontroldemo\usart.o"
+"intelligentcontroldemo\stm32f4xx_it.o"
+"intelligentcontroldemo\stm32f4xx_hal_msp.o"
+"intelligentcontroldemo\stm32f4xx_hal_uart.o"
+"intelligentcontroldemo\stm32f4xx_hal_rcc.o"
+"intelligentcontroldemo\stm32f4xx_hal_rcc_ex.o"
+"intelligentcontroldemo\stm32f4xx_hal_flash.o"
+"intelligentcontroldemo\stm32f4xx_hal_flash_ex.o"
+"intelligentcontroldemo\stm32f4xx_hal_flash_ramfunc.o"
+"intelligentcontroldemo\stm32f4xx_hal_gpio.o"
+"intelligentcontroldemo\stm32f4xx_hal_dma_ex.o"
+"intelligentcontroldemo\stm32f4xx_hal_dma.o"
+"intelligentcontroldemo\stm32f4xx_hal_pwr.o"
+"intelligentcontroldemo\stm32f4xx_hal_pwr_ex.o"
+"intelligentcontroldemo\stm32f4xx_hal_cortex.o"
+"intelligentcontroldemo\stm32f4xx_hal.o"
+"intelligentcontroldemo\stm32f4xx_hal_exti.o"
+"intelligentcontroldemo\system_stm32f4xx.o"
+"intelligentcontroldemo\my_main.o"
+--library_type=microlib --strict --scatter "IntelligentControlDemo\IntelligentControlDemo.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "IntelligentControlDemo.map" -o IntelligentControlDemo\IntelligentControlDemo.axf
