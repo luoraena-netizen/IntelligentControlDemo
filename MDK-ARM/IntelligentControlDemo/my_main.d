@@ -27,7 +27,11 @@ intelligentcontroldemo\my_main.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_
 intelligentcontroldemo\my_main.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h
 intelligentcontroldemo\my_main.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h
 intelligentcontroldemo\my_main.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h
+intelligentcontroldemo\my_main.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h
+intelligentcontroldemo\my_main.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h
 intelligentcontroldemo\my_main.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h
 intelligentcontroldemo\my_main.o: ../Core/Inc/usart.h
 intelligentcontroldemo\my_main.o: ../Core/Inc/main.h
+intelligentcontroldemo\my_main.o: ../Core/Inc/tim.h
 intelligentcontroldemo\my_main.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdio.h
+intelligentcontroldemo\my_main.o: ..\My_Code\my_key.h
