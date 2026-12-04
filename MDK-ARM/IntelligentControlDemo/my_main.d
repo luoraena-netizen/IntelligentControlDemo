@@ -25,6 +25,8 @@ intelligentcontroldemo\my_main.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_
 intelligentcontroldemo\my_main.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h
 intelligentcontroldemo\my_main.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h
 intelligentcontroldemo\my_main.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h
+intelligentcontroldemo\my_main.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_sram.h
+intelligentcontroldemo\my_main.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_fsmc.h
 intelligentcontroldemo\my_main.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h
 intelligentcontroldemo\my_main.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h
 intelligentcontroldemo\my_main.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h
@@ -35,3 +37,8 @@ intelligentcontroldemo\my_main.o: ../Core/Inc/main.h
 intelligentcontroldemo\my_main.o: ../Core/Inc/tim.h
 intelligentcontroldemo\my_main.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdio.h
 intelligentcontroldemo\my_main.o: ..\My_Code\my_key.h
+intelligentcontroldemo\my_main.o: ..\My_Code\lcd_config.h
+intelligentcontroldemo\my_main.o: ..\My_Code\touch_TSC2046.h
+intelligentcontroldemo\my_main.o: ..\My_Code\lcd_port.h
+intelligentcontroldemo\my_main.o: ..\My_Code\lcd_config.h
+intelligentcontroldemo\my_main.o: ..\My_Code\ili9341.h

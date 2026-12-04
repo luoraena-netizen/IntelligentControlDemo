@@ -21,6 +21,7 @@
 #include "tim.h"
 #include "usart.h"
 #include "gpio.h"
+#include "fsmc.h"
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
@@ -90,6 +91,7 @@ int main(void)
   MX_GPIO_Init();
   MX_UART4_Init();
   MX_TIM6_Init();
+  MX_FSMC_Init();
   /* USER CODE BEGIN 2 */
   my_main();
   /* USER CODE END 2 */

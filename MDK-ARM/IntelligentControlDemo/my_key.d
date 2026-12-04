@@ -25,6 +25,8 @@ intelligentcontroldemo\my_key.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_h
 intelligentcontroldemo\my_key.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h
 intelligentcontroldemo\my_key.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h
 intelligentcontroldemo\my_key.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h
+intelligentcontroldemo\my_key.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_sram.h
+intelligentcontroldemo\my_key.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_fsmc.h
 intelligentcontroldemo\my_key.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h
 intelligentcontroldemo\my_key.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h
 intelligentcontroldemo\my_key.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h
