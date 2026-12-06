@@ -1,0 +1,14 @@
+intelligentcontroldemo\stream_buffer.o: ..\FreeRtos\src\stream_buffer.c
+intelligentcontroldemo\stream_buffer.o: D:\keil5\ARM\ARMCC\Bin\..\include\string.h
+intelligentcontroldemo\stream_buffer.o: ../FreeRtos/include/FreeRTOS.h
+intelligentcontroldemo\stream_buffer.o: D:\keil5\ARM\ARMCC\Bin\..\include\stddef.h
+intelligentcontroldemo\stream_buffer.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+intelligentcontroldemo\stream_buffer.o: ../Core/Inc/FreeRTOSConfig.h
+intelligentcontroldemo\stream_buffer.o: ../FreeRtos/include/projdefs.h
+intelligentcontroldemo\stream_buffer.o: ../FreeRtos/include/portable.h
+intelligentcontroldemo\stream_buffer.o: ../FreeRtos/include/deprecated_definitions.h
+intelligentcontroldemo\stream_buffer.o: ../FreeRtos/portable/ARM_CM4F/portmacro.h
+intelligentcontroldemo\stream_buffer.o: ../FreeRtos/include/mpu_wrappers.h
+intelligentcontroldemo\stream_buffer.o: ../FreeRtos/include/task.h
+intelligentcontroldemo\stream_buffer.o: ../FreeRtos/include/list.h
+intelligentcontroldemo\stream_buffer.o: ../FreeRtos/include/stream_buffer.h

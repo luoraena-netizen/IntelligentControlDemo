@@ -1,0 +1,14 @@
+intelligentcontroldemo\heap_4.o: ..\FreeRtos\portable\MemMang\heap_4.c
+intelligentcontroldemo\heap_4.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdlib.h
+intelligentcontroldemo\heap_4.o: D:\keil5\ARM\ARMCC\Bin\..\include\string.h
+intelligentcontroldemo\heap_4.o: ../FreeRtos/include/FreeRTOS.h
+intelligentcontroldemo\heap_4.o: D:\keil5\ARM\ARMCC\Bin\..\include\stddef.h
+intelligentcontroldemo\heap_4.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+intelligentcontroldemo\heap_4.o: ../Core/Inc/FreeRTOSConfig.h
+intelligentcontroldemo\heap_4.o: ../FreeRtos/include/projdefs.h
+intelligentcontroldemo\heap_4.o: ../FreeRtos/include/portable.h
+intelligentcontroldemo\heap_4.o: ../FreeRtos/include/deprecated_definitions.h
+intelligentcontroldemo\heap_4.o: ../FreeRtos/portable/ARM_CM4F/portmacro.h
+intelligentcontroldemo\heap_4.o: ../FreeRtos/include/mpu_wrappers.h
+intelligentcontroldemo\heap_4.o: ../FreeRtos/include/task.h
+intelligentcontroldemo\heap_4.o: ../FreeRtos/include/list.h

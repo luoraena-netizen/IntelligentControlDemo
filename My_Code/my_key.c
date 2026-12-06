@@ -8,7 +8,7 @@
 #define KEY_LONG_REPEAT   20    // 长按后重复触发阈值
 KEY_EVENT key_event[KEY_COUNT]; //按键事件的标志
 KEY_STATE key_state[KEY_COUNT];//状态机的标志
-uint8_t key_time[KEY_COUNT]; // 每个按键计时，单位是扫描周期
+uint16_t key_time[KEY_COUNT]; // 每个按键计时，单位是扫描周期
 
 /* 主函数使用实例 */
 /* if (Key_Check(KEY1, KEY_EVENT_SINGLE)||Key_Check(KEY1,KEY_EVENT_REPEAT))

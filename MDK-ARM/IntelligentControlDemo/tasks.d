@@ -1,0 +1,17 @@
+intelligentcontroldemo\tasks.o: ..\FreeRtos\src\tasks.c
+intelligentcontroldemo\tasks.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdlib.h
+intelligentcontroldemo\tasks.o: D:\keil5\ARM\ARMCC\Bin\..\include\string.h
+intelligentcontroldemo\tasks.o: ../FreeRtos/include/FreeRTOS.h
+intelligentcontroldemo\tasks.o: D:\keil5\ARM\ARMCC\Bin\..\include\stddef.h
+intelligentcontroldemo\tasks.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+intelligentcontroldemo\tasks.o: ../Core/Inc/FreeRTOSConfig.h
+intelligentcontroldemo\tasks.o: ../FreeRtos/include/projdefs.h
+intelligentcontroldemo\tasks.o: ../FreeRtos/include/portable.h
+intelligentcontroldemo\tasks.o: ../FreeRtos/include/deprecated_definitions.h
+intelligentcontroldemo\tasks.o: ../FreeRtos/portable/ARM_CM4F/portmacro.h
+intelligentcontroldemo\tasks.o: ../FreeRtos/include/mpu_wrappers.h
+intelligentcontroldemo\tasks.o: ../FreeRtos/include/task.h
+intelligentcontroldemo\tasks.o: ../FreeRtos/include/list.h
+intelligentcontroldemo\tasks.o: ../FreeRtos/include/timers.h
+intelligentcontroldemo\tasks.o: ../FreeRtos/include/stack_macros.h
+intelligentcontroldemo\tasks.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdio.h

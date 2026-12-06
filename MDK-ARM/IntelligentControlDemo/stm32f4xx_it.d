@@ -34,3 +34,12 @@ intelligentcontroldemo\stm32f4xx_it.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32
 intelligentcontroldemo\stm32f4xx_it.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h
 intelligentcontroldemo\stm32f4xx_it.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h
 intelligentcontroldemo\stm32f4xx_it.o: ../Core/Inc/stm32f4xx_it.h
+intelligentcontroldemo\stm32f4xx_it.o: ../FreeRtos/include/FreeRtos.h
+intelligentcontroldemo\stm32f4xx_it.o: ../Core/Inc/FreeRTOSConfig.h
+intelligentcontroldemo\stm32f4xx_it.o: ../FreeRtos/include/projdefs.h
+intelligentcontroldemo\stm32f4xx_it.o: ../FreeRtos/include/portable.h
+intelligentcontroldemo\stm32f4xx_it.o: ../FreeRtos/include/deprecated_definitions.h
+intelligentcontroldemo\stm32f4xx_it.o: ../FreeRtos/portable/ARM_CM4F/portmacro.h
+intelligentcontroldemo\stm32f4xx_it.o: ../FreeRtos/include/mpu_wrappers.h
+intelligentcontroldemo\stm32f4xx_it.o: ../FreeRtos/include/task.h
+intelligentcontroldemo\stm32f4xx_it.o: ../FreeRtos/include/list.h

@@ -1,0 +1,12 @@
+intelligentcontroldemo\list.o: ..\FreeRtos\src\list.c
+intelligentcontroldemo\list.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdlib.h
+intelligentcontroldemo\list.o: ../FreeRtos/include/FreeRTOS.h
+intelligentcontroldemo\list.o: D:\keil5\ARM\ARMCC\Bin\..\include\stddef.h
+intelligentcontroldemo\list.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+intelligentcontroldemo\list.o: ../Core/Inc/FreeRTOSConfig.h
+intelligentcontroldemo\list.o: ../FreeRtos/include/projdefs.h
+intelligentcontroldemo\list.o: ../FreeRtos/include/portable.h
+intelligentcontroldemo\list.o: ../FreeRtos/include/deprecated_definitions.h
+intelligentcontroldemo\list.o: ../FreeRtos/portable/ARM_CM4F/portmacro.h
+intelligentcontroldemo\list.o: ../FreeRtos/include/mpu_wrappers.h
+intelligentcontroldemo\list.o: ../FreeRtos/include/list.h

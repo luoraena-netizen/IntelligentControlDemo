@@ -1,4 +1,4 @@
-/* USER CODE BEGIN Header */
+    /* USER CODE BEGIN Header */
 /**
   ******************************************************************************
   * File Name          : FSMC.h
@@ -20,7 +20,7 @@
 /* Define to prevent recursive inclusion -------------------------------------*/
 #ifndef __FSMC_H
 #define __FSMC_H
-#ifdef __cplusplus
+#ifdef __cplusplus  
  extern "C" {
 #endif
 

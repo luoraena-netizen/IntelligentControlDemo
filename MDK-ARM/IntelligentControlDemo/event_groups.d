@@ -1,0 +1,15 @@
+intelligentcontroldemo\event_groups.o: ..\FreeRtos\src\event_groups.c
+intelligentcontroldemo\event_groups.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdlib.h
+intelligentcontroldemo\event_groups.o: ../FreeRtos/include/FreeRTOS.h
+intelligentcontroldemo\event_groups.o: D:\keil5\ARM\ARMCC\Bin\..\include\stddef.h
+intelligentcontroldemo\event_groups.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+intelligentcontroldemo\event_groups.o: ../Core/Inc/FreeRTOSConfig.h
+intelligentcontroldemo\event_groups.o: ../FreeRtos/include/projdefs.h
+intelligentcontroldemo\event_groups.o: ../FreeRtos/include/portable.h
+intelligentcontroldemo\event_groups.o: ../FreeRtos/include/deprecated_definitions.h
+intelligentcontroldemo\event_groups.o: ../FreeRtos/portable/ARM_CM4F/portmacro.h
+intelligentcontroldemo\event_groups.o: ../FreeRtos/include/mpu_wrappers.h
+intelligentcontroldemo\event_groups.o: ../FreeRtos/include/task.h
+intelligentcontroldemo\event_groups.o: ../FreeRtos/include/list.h
+intelligentcontroldemo\event_groups.o: ../FreeRtos/include/timers.h
+intelligentcontroldemo\event_groups.o: ../FreeRtos/include/event_groups.h

@@ -1,0 +1,15 @@
+intelligentcontroldemo\queue.o: ..\FreeRtos\src\queue.c
+intelligentcontroldemo\queue.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdlib.h
+intelligentcontroldemo\queue.o: D:\keil5\ARM\ARMCC\Bin\..\include\string.h
+intelligentcontroldemo\queue.o: ../FreeRtos/include/FreeRTOS.h
+intelligentcontroldemo\queue.o: D:\keil5\ARM\ARMCC\Bin\..\include\stddef.h
+intelligentcontroldemo\queue.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+intelligentcontroldemo\queue.o: ../Core/Inc/FreeRTOSConfig.h
+intelligentcontroldemo\queue.o: ../FreeRtos/include/projdefs.h
+intelligentcontroldemo\queue.o: ../FreeRtos/include/portable.h
+intelligentcontroldemo\queue.o: ../FreeRtos/include/deprecated_definitions.h
+intelligentcontroldemo\queue.o: ../FreeRtos/portable/ARM_CM4F/portmacro.h
+intelligentcontroldemo\queue.o: ../FreeRtos/include/mpu_wrappers.h
+intelligentcontroldemo\queue.o: ../FreeRtos/include/task.h
+intelligentcontroldemo\queue.o: ../FreeRtos/include/list.h
+intelligentcontroldemo\queue.o: ../FreeRtos/include/queue.h

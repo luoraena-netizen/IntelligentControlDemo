@@ -1,0 +1,13 @@
+intelligentcontroldemo\croutine.o: ..\FreeRtos\src\croutine.c
+intelligentcontroldemo\croutine.o: ../FreeRtos/include/FreeRTOS.h
+intelligentcontroldemo\croutine.o: D:\keil5\ARM\ARMCC\Bin\..\include\stddef.h
+intelligentcontroldemo\croutine.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+intelligentcontroldemo\croutine.o: ../Core/Inc/FreeRTOSConfig.h
+intelligentcontroldemo\croutine.o: ../FreeRtos/include/projdefs.h
+intelligentcontroldemo\croutine.o: ../FreeRtos/include/portable.h
+intelligentcontroldemo\croutine.o: ../FreeRtos/include/deprecated_definitions.h
+intelligentcontroldemo\croutine.o: ../FreeRtos/portable/ARM_CM4F/portmacro.h
+intelligentcontroldemo\croutine.o: ../FreeRtos/include/mpu_wrappers.h
+intelligentcontroldemo\croutine.o: ../FreeRtos/include/task.h
+intelligentcontroldemo\croutine.o: ../FreeRtos/include/list.h
+intelligentcontroldemo\croutine.o: ../FreeRtos/include/croutine.h
