@@ -18,7 +18,7 @@ void my_main(void)
     while (1)
     {
         
-    }git
+    }
 }
 
 /* 串口重定向函数 */
